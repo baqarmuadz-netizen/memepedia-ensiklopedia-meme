@@ -11,12 +11,12 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakart
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000'),
-  title: { default: 'Memepedia — Ensiklopedia Meme Multibahasa', template: '%s · Memepedia' },
+  title: { default: 'MemeDex — Ensiklopedia Meme Multibahasa', template: '%s · MemeDex' },
   description:
-    'Memepedia membantu kamu memahami meme: asal-usul, konteks, makna, dan kapan dipakai. Arsip meme edukatif untuk semua usia dalam 4 bahasa.',
-  keywords: ['meme', 'ensiklopedia meme', 'arti meme', 'asal usul meme', 'memepedia', 'meme encyclopedia'],
+    'MemeDex membantu kamu memahami meme: asal-usul, konteks, makna, dan kapan dipakai. Arsip meme edukatif untuk semua usia dalam 4 bahasa.',
+  keywords: ['meme', 'ensiklopedia meme', 'arti meme', 'asal usul meme', 'memeDex', 'meme encyclopedia'],
   generator: 'v0.app',
-  openGraph: { type: 'website', siteName: 'Memepedia', locale: 'id_ID' },
+  openGraph: { type: 'website', siteName: 'MemeDex', locale: 'id_ID' },
   twitter: { card: 'summary_large_image' },
   icons: {
     icon: [
