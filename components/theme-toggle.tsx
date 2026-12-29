@@ -18,7 +18,7 @@ export function ThemeToggle() {
     root.classList.add('theme-switching')
     root.classList.toggle('dark', next)
     root.classList.toggle('light', !next)
-    localStorage.setItem('memepedia-theme', next ? 'dark' : 'light')
+    localStorage.setItem('memedex-theme', next ? 'dark' : 'light')
     setIsDark(next)
     window.setTimeout(() => root.classList.remove('theme-switching'), 550)
   }
@@ -36,14 +36,14 @@ export function ThemeToggle() {
       <AnimatePresence mode="wait" initial={false}>
         {isDark !== null && (
           <motion.span
-            key={isDark ? 'sun' : 'moon'}
+            key={isDark ? 'moon' : 'sun'}
             initial={{ y: 18, rotate: -90, opacity: 0 }}
             animate={{ y: 0, rotate: 0, opacity: 1 }}
             exit={{ y: -18, rotate: 90, opacity: 0 }}
             transition={{ duration: 0.3 }}
             aria-hidden
           >
-            {isDark ? '☀️' : '🌙'}
+            {isDark ? '🌙' : '☀️'}
           </motion.span>
         )}
       </AnimatePresence>
