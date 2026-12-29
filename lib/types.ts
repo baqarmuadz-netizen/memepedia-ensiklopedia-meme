@@ -1,5 +1,7 @@
-export type Lang = 'id' | 'en' | 'pt' | 'es'
-
+export type Lang =
+  | 'id' | 'en' | 'pt' | 'es'
+  | 'fr' | 'de' | 'ja' | 'ko' | 'zh' | 'ar' | 'hi' | 'tr'
+  | 'ru' | 'th' | 'vi' | 'ms' | 'fil'
 export type Localized = { id: string; en: string; pt?: string; es?: string }
 
 export type CategorySlug =
