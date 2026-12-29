@@ -32,7 +32,7 @@ export default function TentangPage() {
           Instagram
         </a>
         <a
-          href="https://tiktok.com/zennclaude"
+          href="https://tiktok.com/@zennclaude"
           target="_blank"
           rel="noopener noreferrer"
           className="text-sm font-medium hover:text-primary transition-colors"
