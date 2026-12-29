@@ -5,10 +5,26 @@ export const LANGS: { code: Lang; flag: string; label: string }[] = [
   { code: 'en', flag: '🇬🇧', label: 'English' },
   { code: 'pt', flag: '🇧🇷', label: 'Português' },
   { code: 'es', flag: '🇪🇸', label: 'Español' },
+  { code: 'fr', flag: '🇫🇷', label: 'Français' },
+  { code: 'de', flag: '🇩🇪', label: 'Deutsch' },
+  { code: 'ja', flag: '🇯🇵', label: '日本語' },
+  { code: 'ko', flag: '🇰🇷', label: '한국어' },
+  { code: 'zh', flag: '🇨🇳', label: '中文' },
+  { code: 'ar', flag: '🇸🇦', label: 'العربية' },
+  { code: 'hi', flag: '🇮🇳', label: 'हिन्दी' },
+  { code: 'tr', flag: '🇹🇷', label: 'Türkçe' },
+  { code: 'ru', flag: '🇷🇺', label: 'Русский' },
+  { code: 'th', flag: '🇹🇭', label: 'ไทย' },
+  { code: 'vi', flag: '🇻🇳', label: 'Tiếng Việt' },
+  { code: 'ms', flag: '🇲🇾', label: 'Melayu' },
+  { code: 'fil', flag: '🇵🇭', label: 'Filipino' },
 ]
-
 export function isLang(value: unknown): value is Lang {
   return value === 'id' || value === 'en' || value === 'pt' || value === 'es'
+    || value === 'fr' || value === 'de' || value === 'ja' || value === 'ko'
+    || value === 'zh' || value === 'ar' || value === 'hi' || value === 'tr'
+    || value === 'ru' || value === 'th' || value === 'vi' || value === 'ms'
+    || value === 'fil'
 }
 
 const id = {
@@ -561,4 +577,7 @@ const es: Dict = {
   },
 }
 
-export const DICTS: Record<Lang, Dict> = { id, en, pt, es }
+const translations: Record<Lang, Dict> = {
+  id, en, pt, es,
+  fr, de, ja, ko, zh, ar, hi, tr, ru, th, vi, ms, fil,
+}
