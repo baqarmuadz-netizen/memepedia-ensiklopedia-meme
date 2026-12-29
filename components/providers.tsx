@@ -2,7 +2,7 @@
 
 import { MotionConfig } from 'framer-motion'
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
-import { DICTS, isLang, type Dict } from '@/lib/i18n'
+import { translations as DICTS, isLang, type Dict } from '@/lib/i18n'
 import type { Lang } from '@/lib/types'
 
 const LANG_KEY = 'memepedia-lang'
