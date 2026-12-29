@@ -79,7 +79,7 @@ export function AboutView() {
             </p>
             <div className="flex gap-4 mt-3">
               <a
-                href="https://instagram.com/muadz"
+                href="https://instagram.com/muadz.archive_"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm font-medium hover:text-primary transition-colors"
@@ -87,7 +87,7 @@ export function AboutView() {
                 Instagram
               </a>
               <a
-                href="https://tiktok.com/@zenncl"
+                href="https://tiktok.com/@zennclaude"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm font-medium hover:text-primary transition-colors"
