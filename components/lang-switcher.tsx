@@ -11,7 +11,7 @@ export function LangSwitcher() {
   const { lang, setLang, t } = useI18n()
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
-  const current = LANGS.find((l) => l.code === lang)!
+  const current = LANGS.find((l) => l.code === lang) ?? LANGS[0]
 
   useEffect(() => {
     if (!open) return
@@ -40,8 +40,12 @@ export function LangSwitcher() {
       >
         <span aria-hidden>{current.flag}</span>
         <span>{current.code.toUpperCase()}</span>
-        <ChevronDown className={cn('size-4 transition-transform duration-300', open && 'rotate-180')} aria-hidden />
+        <ChevronDown
+          className={cn('size-4 transition-transform duration-300', open && 'rotate-180')}
+          aria-hidden
+        />
       </motion.button>
+
       <AnimatePresence>
         {open && (
           <motion.ul
@@ -52,7 +56,7 @@ export function LangSwitcher() {
             exit={{ opacity: 0, y: -6, scale: 0.96 }}
             transition={{ duration: 0.18 }}
             className="absolute right-0 z-50 mt-2 flex max-h-80 w-52 origin-top-right flex-col gap-1 overflow-y-auto rounded-2xl border bg-popover p-1.5 shadow-xl"
-            ></motion.ul>
+          >
             {LANGS.map((l) => (
               <li key={l.code}>
                 <button
@@ -72,7 +76,9 @@ export function LangSwitcher() {
                     {l.flag}
                   </span>
                   <span className="flex-1">{l.label}</span>
-                  <span className="text-xs text-muted-foreground">{l.code.toUpperCase()}</span>
+                  <span className="text-xs text-muted-foreground">
+                    {l.code.toUpperCase()}
+                  </span>
                   {l.code === lang && <Check className="size-4 text-primary" aria-hidden />}
                 </button>
               </li>
