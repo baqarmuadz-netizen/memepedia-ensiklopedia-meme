@@ -51,8 +51,8 @@ export function LangSwitcher() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -6, scale: 0.96 }}
             transition={{ duration: 0.18 }}
-            className="absolute right-0 z-50 mt-2 flex w-52 origin-top-right flex-col gap-1 rounded-2xl border bg-popover p-1.5 shadow-xl"
-          >
+            className="absolute right-0 z-50 mt-2 flex max-h-80 w-52 origin-top-right flex-col gap-1 overflow-y-auto rounded-2xl border bg-popover p-1.5 shadow-xl"
+            ></motion.ul>
             {LANGS.map((l) => (
               <li key={l.code}>
                 <button
