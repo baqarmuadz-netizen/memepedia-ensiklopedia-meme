@@ -774,4 +774,5 @@ const translations: Record<Lang, Dict> = {
   id, en, pt, es,
   fr, de, ja, ko, zh, ar, hi, tr, ru, th, vi, ms, fil,
 }
+
 export const DICTS = translations
