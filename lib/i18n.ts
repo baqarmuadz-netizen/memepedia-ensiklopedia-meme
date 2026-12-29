@@ -141,9 +141,9 @@ const id = {
     flow: ['Kamu mengirim', 'Tim memeriksa fakta & sumber', 'Meme diterbitkan dengan kredit'],
   },
   about: {
-    title: 'Tentang Memepedia',
+    title: 'Tentang MemeDex',
     intro:
-      'Memepedia adalah ensiklopedia meme multibahasa. Kami percaya meme adalah bagian dari budaya — dan budaya layak didokumentasikan dengan konteks yang jelas, supaya siapa pun, dari remaja sampai orang tua, bisa ikut paham.',
+      'MemeDex adalah ensiklopedia meme multibahasa. Kami percaya meme adalah bagian dari budaya — dan budaya layak didokumentasikan dengan konteks yang jelas, supaya siapa pun, dari remaja sampai orang tua, bisa ikut paham.',
     principlesTitle: 'Prinsip kami',
     principles: [
       { title: 'Edukatif', desc: 'Menjelaskan asal-usul dan makna, bukan sekadar mengumpulkan gambar lucu.' },
@@ -280,9 +280,9 @@ const en: Dict = {
     flow: ['You submit', 'The team checks facts & sources', 'The meme is published with credit'],
   },
   about: {
-    title: 'About Memepedia',
+    title: 'About MemeDex',
     intro:
-      'Memepedia is a multilingual meme encyclopedia. We believe memes are part of culture — and culture deserves to be documented with clear context, so anyone, from teenagers to parents, can understand.',
+      'MemeDex is a multilingual meme encyclopedia. We believe memes are part of culture — and culture deserves to be documented with clear context, so anyone, from teenagers to parents, can understand.',
     principlesTitle: 'Our principles',
     principles: [
       { title: 'Educational', desc: 'Explaining origins and meaning, not just collecting funny pictures.' },
@@ -417,9 +417,9 @@ const pt: Dict = {
     flow: ['Você envia', 'A equipe checa fatos e fontes', 'O meme é publicado com crédito'],
   },
   about: {
-    title: 'Sobre o Memepedia',
+    title: 'Sobre o MemeDex',
     intro:
-      'O Memepedia é uma enciclopédia multilíngue de memes. Acreditamos que memes fazem parte da cultura — e a cultura merece ser documentada com contexto claro, para que todos, de adolescentes a pais, possam entender.',
+      'O MemeDex é uma enciclopédia multilíngue de memes. Acreditamos que memes fazem parte da cultura — e a cultura merece ser documentada com contexto claro, para que todos, de adolescentes a pais, possam entender.',
     principlesTitle: 'Nossos princípios',
     principles: [
       { title: 'Educativo', desc: 'Explicamos origem e significado, não só juntamos imagens engraçadas.' },
@@ -554,9 +554,9 @@ const es: Dict = {
     flow: ['Tú envías', 'El equipo verifica datos y fuentes', 'El meme se publica con crédito'],
   },
   about: {
-    title: 'Acerca de Memepedia',
+    title: 'Acerca de MemeDex',
     intro:
-      'Memepedia es una enciclopedia multilingüe de memes. Creemos que los memes son parte de la cultura — y la cultura merece documentarse con contexto claro, para que cualquiera, de adolescentes a padres, pueda entenderla.',
+      'MemeDex es una enciclopedia multilingüe de memes. Creemos que los memes son parte de la cultura — y la cultura merece documentarse con contexto claro, para que cualquiera, de adolescentes a padres, pueda entenderla.',
     principlesTitle: 'Nuestros principios',
     principles: [
       { title: 'Educativo', desc: 'Explicamos el origen y el significado, no solo juntamos imágenes graciosas.' },
