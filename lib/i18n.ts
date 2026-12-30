@@ -770,7 +770,7 @@ const fil: Dict = {
   about: { title: 'Tungkol sa MemeDex', intro: 'Ang MemeDex ay isang multilingguwal na ensiklopedya ng meme. Naniniwala kaming bahagi ng kultura ang meme, at dapat itong idokumento nang may malinaw na konteksto para maintindihan ng lahat, mula tinedyer hanggang magulang.', principlesTitle: 'Ang aming mga prinsipyo', principles: [{ title: 'Edukasyonal', desc: 'Ipinapaliwanag ang pinagmulan at kahulugan, hindi lang nangongolekta ng nakakatawang larawan.' }, { title: 'May kredito', desc: 'Nakasaad sa bawat meme ang orihinal na gumawa at pinagmulan.' }, { title: 'Para sa lahat ng edad', desc: 'Nagpapaliwanag ang Parent Mode nang walang anumang slang.' }, { title: 'Hindi pangkomersiyo', desc: 'Walang ad, alok na pautang, o mapilit na paghingi ng donasyon.' }], roadmapTitle: 'Paparating', roadmap: ['Koleksiyon ng lokal na meme ng Indonesia', 'Kumpletong salin sa PT at ES', 'Lagyan ng Meme ang Iyong Larawan'], creditsTitle: 'Copyright at kredito', creditsDesc: 'Pag-aari pa rin ng mga orihinal na gumawa ang lahat ng larawan at ipinapakita para sa edukasyon at pag-archive. Kung sa iyo ang isang gawa at gusto mong ayusin ang kredito o alisin ito, kontakin kami sa pahinang Mag-ambag.' },
   footer: { tagline: 'Isang multilingguwal na ensiklopedya ng meme para sa lahat ng edad.', nonProfit: 'Walang ad. Walang alok na pautang. Walang mapilit na paghingi ng donasyon. Edukasyon at archive lang.', rights: 'Pag-aari ng orihinal na gumawa ang mga larawan, ginagamit para sa edukasyon at archive.' },
 }
-const translations: Record<Lang, Dict> = {
+export const translations: Record<Lang, Dict> = {
   id, en, pt, es,
   fr, de, ja, ko, zh, ar, hi, tr, ru, th, vi, ms, fil,
 }
