@@ -421,7 +421,7 @@ export const memes: Meme[] = [
   tahun: 2018,
   kategori: ['hiburan', 'tokoh-publik'],
   genre: ['reaction', 'relatable'],
-  gambar_url: '/images/freekitiw.jpg',
+  gambar_url: '/images/freekitiw.webp',
   kredit: 'Sule (YouTube)',
   arsip_teks: {
     id: 'Sule memakai topi biru dan kaus Samsung, mengangkat tangan dengan ekspresi khas.',
@@ -498,7 +498,7 @@ export const memes: Meme[] = [
   tahun: 2020,
   kategori: ['hiburan', 'global'],
   genre: ['reaction', 'satir'],
-  gambar_url: '/images/agus-indihome.jpg',
+  gambar_url: '/images/agus-indihome.jpeg',
   kredit: 'IndiHome (Iklan)',
   arsip_teks: {
     id: 'Pria berseragam merah IndiHome menunjuk daftar harga paket internet.',
@@ -536,7 +536,7 @@ export const memes: Meme[] = [
   tahun: 2019,
   kategori: ['hiburan', 'bahasa'],
   genre: ['reaction', 'relatable'],
-  gambar_url: '/images/aduh-kamera-depan.jpg',
+  gambar_url: '/images/aduh-kamera-depan.jpeg',
   kredit: 'Tidak diketahui',
   arsip_teks: {
     id: 'Rekaman seseorang yang tampak kaget saat menyadari kamera depan sedang merekam, padahal ia mengira kamera belakang yang aktif.',
@@ -575,7 +575,7 @@ export const memes: Meme[] = [
   tahun: 2019,
   kategori: ['hiburan', 'bahasa'],
   genre: ['satir', 'absurd'],
-  gambar_url: '/images/saya-kan-orang-2.jpg',
+  gambar_url: '/images/saya-kan-orang-2.jpeg',
   kredit: 'Pak Vincent (Video viral)',
   arsip_teks: {
     id: 'Pak Vincent mengambil dua porsi nasi sambil bercanda bahwa dirinya dihitung dua orang.',
