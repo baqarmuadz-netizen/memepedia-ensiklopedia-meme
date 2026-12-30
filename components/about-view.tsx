@@ -75,7 +75,7 @@ export function AboutView() {
               </span>
             </div>
             <p className="mt-2 text-sm text-muted-foreground">
-              Kreator digital yang suka meme dan ingin bikin arsip meme edukatif.
+              Anak remaja yang suka meme dan ingin membuat arsip meme edukatif.
             </p>
             <div className="flex gap-4 mt-3">
               <a
