@@ -459,7 +459,7 @@ export const memes: Meme[] = [
   tahun: 2023,
   kategori: ['hiburan', 'bahasa'],
   genre: ['relatable', 'reaction'],
-  gambar_url: '/images/bercandya.jpg',
+  gambar_url: '/images/bercandya.webp',
   kredit: 'Danang Giri Sadewa (@thesadewa, TikTok)',
   arsip_teks: {
     id: 'Seorang perempuan (Gege) diwawancarai tentang proses masuk UGM, lalu terkaget setelah jawabannya terdengar menyombongkan diri.',
